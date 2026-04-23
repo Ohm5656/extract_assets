@@ -1,0 +1,11 @@
+venv/
+.tmp/
+.transparent-background/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+output/*
+!output/.gitkeep
+
